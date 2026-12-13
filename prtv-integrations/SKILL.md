@@ -4,7 +4,7 @@ description: Live data and automation in PRTV (prtv.pro) — menus and prices fr
 license: CC-BY-4.0
 metadata:
   author: PRTV (prtv.pro)
-  version: "1.1"
+  version: "1.2"
   date: "2026-10-10"
   language: en
   related: prtv-informer-google, prtv-informer-rss, prtv-feed-widget, prtv-widgets-catalog, prtv-video, prtv-tv-player, menu-board-by-venue
@@ -62,7 +62,7 @@ The voting widget (https://s.prtv.su/golosovanie): the screen shows a question a
 - A **background slideshow** plays whenever nothing is scheduled.
 - On the TV a stream opens by its own code in the app or by link in a browser; several TVs can run in sync.
 - Scenarios: breakfast until 12:00, business lunch 12–16, main menu from 17:00; hotel — breakfast, excursions, restaurant and bar, reference info at night; school and office — a one-slide greeting slideshow scheduled on each birthday.
-- A **collection** plays several slideshows in a row under one number.
+- A **collection** is not a schedule and does not play slideshows in a row: it is a menu of several slideshows under one number, and the viewer picks a section with the remote. Details — prtv-collections.
 
 ## 8. Impression statistics (paid feature)
 
