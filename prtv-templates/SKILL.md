@@ -4,10 +4,10 @@ description: Free PRTV (prtv.pro) system templates as a first test of the servic
 license: CC-BY-4.0
 metadata:
   author: PRTV (prtv.pro)
-  version: "1.0"
-  date: "2026-09-27"
+  version: "1.1"
+  date: "2026-12-13"
   language: en
-  related: prtv-digital-signage, menu-board-by-venue, prtv-text-element, prtv-widgets-catalog, prtv-tv-player
+  related: prtv-digital-signage, menu-board-by-venue, prtv-text-element, prtv-widgets-catalog, prtv-tv-player, prtv-template-patterns
 ---
 
 # PRTV templates — a first test in 10 minutes
@@ -19,6 +19,7 @@ The fastest way to try PRTV is not to build from scratch but to take a free temp
 - Catalogue with previews: https://s.prtv.su/shablony/katalog-shablonov.
 - Any template opens in a TV or computer browser by number: `prtv.su/<5 digits>` (older templates) or `prtv.pro/<7 digits>` (PRO, with leading zeros, e.g. `prtv.pro/0012746`). In the PRTV TV app only the number is typed.
 - In a desktop browser, click the edge of a slide to page through; on a TV use the remote's arrows.
+- Once signed in at prtv.pro, any catalogue template can be viewed without copying: clicking the card picture opens the preview `prtv.pro/templates/preview/<id>?pr=1`, and the ← → arrow keys page through the slides. Judge a template by its preview, not by the card picture: the "Finance" catalogue picture does not match its content.
 - This lets you show a venue owner a template on their own TV before any registration.
 
 ## 2. Copy a template to your account (prtv.pro)
@@ -41,10 +42,11 @@ The fastest way to try PRTV is not to build from scratch but to take a free temp
    - `text-on: true` — "days, hours, minutes, seconds" labels, plus `text-font-color`.
 
    With labels on, make the element about 20 px taller or they are clipped. Simpler: build a new code at https://s.prtv.su/informery/countdown and paste it over the old one.
-4. **Other widgets** (clock, weather, rates, traffic): on the widget page at https://s.prtv.su/informery choose city, colours, font → "Generate widget code" → replace the code in the selected block. Per-widget parameters — **prtv-widgets-catalog**.
-5. **Dead elements**: Twitter, Facebook and Instagram feeds in old templates do not show in Russia — replace with VK, Telegram or RSS.
-6. **Word garbage**: if a text shows "Normal 0 false … mso-style", retype the line.
-7. Verify by reloading the page, then open the public address on the TV.
+4. **A calendar with a hard-coded month.** If a calendar widget URL (`calendar.php`) contains `cur_month=…`, it always shows that month — in the "Fireplace" template, December 2022. Rebuild the code on the calendar widget page without a fixed month.
+5. **Other widgets** (clock, weather, rates, traffic): on the widget page at https://s.prtv.su/informery choose city, colours, font → "Generate widget code" → replace the code in the selected block. Per-widget parameters — **prtv-widgets-catalog**.
+6. **Dead elements**: Twitter, Facebook and Instagram feeds in old templates do not show in Russia — replace with VK, Telegram or RSS.
+7. **Word garbage**: if a text shows "Normal 0 false … mso-style", retype the line.
+8. Verify by reloading the page, then open the public address on the TV.
 
 ## 4. Lighten for a weak TV
 
@@ -73,13 +75,14 @@ Most templates are free. Paid ones show a padlock and a price (e.g. "Beer bar", 
 | School | 11511, 11512, 11513, 11514 |
 | Residential building | 11711, 11712 |
 | Calendars | Moscow 11211, St Petersburg 11212, "Seasons" 11213 |
-| Misc | Olympics 2024 32024, "Fireplace", "Music for 8 March" 11815 |
+| Misc (9 templates) | Olympics 2024 32024, "Music for 8 March" 11815, "Fireplace", "Studio", "Interior. City", "News", "Finance", "Cosy New Year", "New Year 2027". How they are built (layers, permanent elements, transitions) — **prtv-template-patterns** |
 
 PRO template numbers (7 digits) are shown under Templates; the older 5-digit templates sit in the same categories in PRO.
 
 ## What not to do
 
 - Do not show a client a template with past dates and zeroed countdowns.
+- Do not hand over a template without checking every third-party widget and YouTube clip in the preview: in older templates they die (Investing technical analysis in "Finance", broadcasts in "Olympics").
 - Do not click Copy repeatedly — you get duplicates; only the user deletes extra copies.
 - Do not keep the name "Slideshow No. …".
 - Do not put a heavy template on a weak TV without lightening it.
