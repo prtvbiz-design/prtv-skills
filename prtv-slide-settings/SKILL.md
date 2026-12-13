@@ -5,8 +5,8 @@ license: CC-BY-4.0
 metadata:
   author: PRTV (prtv.pro)
   product: PRTV (prtv.pro) digital signage editor
-  version: "1.1"
-  date: "2026-09-26"
+  version: "1.2"
+  date: "2026-12-13"
   language: en
   scope: editor UI + reading page state from DOM; no private API calls
 ---
@@ -91,6 +91,8 @@ In the order of the list, as labelled in the editor:
 
 For signage that people read (menus, price lists) «Без эффекта» or «Затухание» is the safe choice; the 3D transitions draw attention to the change rather than to the content and look different on TV hardware than on a desktop.
 
+**Transitions and permanent elements.** On a slide change only the slide content moves; permanent elements (prtv-element-layout §3) stay put and do not restart. So a slide transition under a still frame reads as turning pages inside a card, and a fade as a change of scene. In the slide data the transition is stored in `displayConfig.transitionType`; the system templates use `NONE`, `FADE`, `SLIDE`, `SLIDE_RIGHT`, `ZOOM`. Continuity can also be held without any transition — by repeating plates at the same coordinates and a teaser button for the next slide; see prtv-template-patterns §4.
+
 ## 6. Background of a slide — three ways
 
 1. **Slideshow defaults** (paintbrush button in the top panel): colour, image or video for *all new* slides; «Применить ко всем» ("Apply to all") pushes them to every existing slide. Right-click on an empty part of the canvas opens the same panel.
@@ -142,4 +144,4 @@ Saving is automatic. There is no save button; "Сохранено" appears after
 
 ## Related
 
-prtv-editor-overview · prtv-element-layout · prtv-text-element · prtv-html-block-animation · prtv-video · prtv-widgets · prtv-agent-rules
+prtv-editor-overview · prtv-element-layout · prtv-text-element · prtv-html-block-animation · prtv-video · prtv-widgets · prtv-template-patterns · prtv-agent-rules · prtv-slideshow-settings · prtv-persistent-element
