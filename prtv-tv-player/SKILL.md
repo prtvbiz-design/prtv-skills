@@ -4,10 +4,10 @@ description: Running a PRTV slideshow on a TV and keeping it stable — prtv.su 
 license: CC-BY-4.0
 metadata:
   author: PRTV (prtv.pro)
-  version: "1.0"
+  version: "1.1"
   date: "2026-09-27"
   language: en
-  related: tv-signage-setup, prtv-digital-signage, prtv-templates, prtv-editor-overview
+  related: tv-signage-setup, prtv-digital-signage, prtv-templates, prtv-editor-overview, prtv-collections
 ---
 
 # PRTV on a TV
@@ -22,7 +22,7 @@ General display, player and network choices are in **tv-signage-setup**. This sk
 
 ## 2. The app
 
-- **App for PRTV.PRO** (since May 2026, test version): APK from https://s.prtv.su/prilozhenie-dlya-prtv-pro. Plays 5- and 7-digit numbers, collections and streams, iiko / R_Keeper / Quick Resto menus; caching and offline. Android 6.0+, 1 GB RAM (2 GB better). Installs on Android TV, Google TV, boxes, Yandex TV and Sber TV.
+- **App for PRTV.PRO** (since May 2026, test version): APK from https://s.prtv.su/prilozhenie-dlya-prtv-pro. Plays 5- and 7-digit numbers, collections and streams, iiko / R_Keeper / Quick Resto menus; caching and offline. Android 6.0+, 1 GB RAM (2 GB better). Installs on Android TV, Google TV, boxes, Yandex TV and Sber TV. The start screen has three fields — «Подборка», «Слайд-шоу», «Поток»: enter a collection code in «Подборка», open a section with OK, return to the menu with Back (prtv-collections).
 - **Old app**, prtv.su only: Google Play (`su.prtv.tvapp`), RuStore, RuMarket or APK from https://s.prtv.su/prilozheniya-dlya-tv. When installing an APK over an old version, uninstall the old one first if it fails.
 - APK install: download in the TV browser or bring it on a USB stick → enable "Unknown sources" (Settings → Apps → Security & restrictions) → install.
 - Samsung (Tizen, 2015+) and LG (webOS, 2014+): via their stores or the browser.
@@ -64,7 +64,7 @@ Slideshow settings also have an **offline image** shown if the connection drops.
 
 ## 8. Burn-in prevention
 
-A static menu for hours burns the panel. At the bottom of slideshow settings — **screen matrix prevention**: a "rainbow" band sweeps the screen at an interval. Recommended: a slow wide band every 3 hours.
+A static menu for hours burns the panel. At the bottom of slideshow settings — **screen matrix prevention**: a "rainbow" band sweeps the screen at an interval. Recommended: a slow wide band every 3 hours. All parameters and how to pick them — prtv-slideshow-settings.
 
 ## 9. Remote control
 
