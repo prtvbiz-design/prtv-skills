@@ -5,8 +5,8 @@ license: CC-BY-4.0
 metadata:
   author: PRTV (prtv.pro)
   product: PRTV (prtv.pro) digital signage editor
-  version: "1.2"
-  date: "2026-10-10"
+  version: "1.3"
+  date: "2026-12-13"
   language: en
   scope: editor UI + reading page state from DOM; no private API calls
 ---
@@ -67,7 +67,17 @@ There are no groups and no lock in the editor; layering is done element by eleme
 
 ## 3. Permanent elements and element actions
 
-**Permanent element** (Yes / No) in the element panel shows the element on every slide of the slideshow — the tool for a logo, a clock or a ticker that should never leave the screen. This is the closest thing to "pinning" an element; there is no separate lock. The same "general settings" block also has a «На всех слайдах» (on all slides) toggle, which does the same for the rotation, and a «Позиция» select («Под всеми» = the bottom layer) next to the numeric «Глубина»; read their current state from the panel rather than assuming it. A permanent element appears on new slides automatically, and duplicating a slide copies permanent elements too — see prtv-agent-rules.
+**Permanent element** (Yes / No) in the element panel moves the element out of the slide's ordinary layer into the permanent layer — the tool for a logo, a clock, a ticker, a shared frame or a video that runs through every slide. There is no separate lock. Next to it, in the "general settings" block:
+
+- **«На всех слайдах»** (on all slides): Yes — the element shows on every slide; No — a «Постоянный на: Выбрать» list appears and the element shows only on the slides picked there, but in the permanent layer;
+- **«Позиция»** (position): «Поверх всех» (over all, the default) or «Под всеми» (under all);
+- the numeric **«Глубина»** (depth) sorts elements only within their own layer.
+
+The player stacks three bands (verified by `z-index` in the preview): permanent «Под всеми» (z = depth) → the slide's ordinary elements (400 + depth) → permanent over all (9000 + depth). So a permanent over-all element with depth 1 is above any slide element, and a permanent «Под всеми» video shows only through the transparent parts of the slide. The "permanent, **not** on all slides" mode is how you put one slide's own element above a shared frame (a presenter in front of a studio set) or under it, into its window.
+
+A permanent element is not recreated on a slide change: video and widgets do not restart, its entrance animation plays once, and during a "slide" transition it stays put. Copies of an element on every slide, by contrast, are created anew each time the slide is shown. Techniques from the system templates — **prtv-template-patterns**.
+
+Read the fields' state from the panel rather than assuming it. A permanent element appears on new slides automatically, and duplicating a slide copies permanent elements too — see prtv-agent-rules.
 
 Actions at the bottom of the element panel: deselect (✕), **duplicate**, **delete** (trash). A small toolbar next to the selected element on the canvas repeats the trash icon and, for images, adds **crop**.
 
@@ -87,7 +97,7 @@ Seven items, identical for every element type. The editor's interface is in Russ
 | 6 | Включить режим работы с перспективой | Perspective mode | Toggle: the element's corners can be dragged one by one — the element fits any quadrilateral (§4.1). |
 | 7 | Включить режим масштабирования | Scaling mode | Toggle. |
 
-Items 4, 5 and 7 change modes whose visible effect was not examined for this skill; leave them off unless the task asks for them.
+Items 4, 5 and 7 change modes whose visible effect was not examined for this skill; leave them off unless the task asks for them. In the data of the system template "Paris 2024 Olympics" the HTML block with the medal table has `styles.scale` 1.52 × 1.77 — the iframe content is stretched, not only the box; probably the trace of the scaling mode (not verified in the editor).
 
 ### 4.1. Perspective
 
@@ -216,4 +226,4 @@ These come from real menu-board builds and from broadcast practice. They are wri
 
 ## Related
 
-prtv-editor-overview · prtv-slide-settings · prtv-text-element · prtv-html-block-animation · prtv-video · prtv-widgets · prtv-design-mockups · prtv-agent-rules
+prtv-editor-overview · prtv-slide-settings · prtv-text-element · prtv-html-block-animation · prtv-video · prtv-widgets · prtv-design-mockups · prtv-template-patterns · prtv-agent-rules
