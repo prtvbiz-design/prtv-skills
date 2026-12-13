@@ -1,6 +1,6 @@
 # Digital signage & PRTV — Agent Skills
 
-[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-31-blue)](https://agentskills.io)
+[![Agent Skills](https://img.shields.io/badge/Agent%20Skills-35-blue)](https://agentskills.io)
 [![skills.sh](https://img.shields.io/badge/npx%20skills%20add-prtvbiz--design%2Fprtv--skills-black)](https://skills.sh/prtvbiz-design/prtv-skills)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![Languages](https://img.shields.io/badge/lang-EN%20%7C%20RU-green)](#)
@@ -93,14 +93,18 @@ Start with **prtv-digital-signage** (router), **prtv-templates** (fastest first 
 | **[prtv-integrations](prtv-integrations/SKILL.md)** | iiko, R_Keeper, Quick Resto menus; Excel, Google Calendar, social feeds, VK Video, IP cameras (RTSP), voting, streams, statistics, licences |
 | **[prtv-editor-overview](prtv-editor-overview/SKILL.md)** | Slideshow → slide → element, the 1920×1080 space, URLs, panels, DOM conventions, fonts, uploads, licences, watermark |
 | **[prtv-agent-rules](prtv-agent-rules/SKILL.md)** | Discipline for an AI browser agent: DOM over screenshots, computed coordinates, verification by reload, JS-tool traps |
+| **[prtv-slideshow-settings](prtv-slideshow-settings/SKILL.md)** | Whole-slideshow level: eight header icons, Slideshow settings (orientation, password, interaction before start, address, fonts, offline image, canvas size), Defaults and Apply to all, burn-in "rainbow" parameters and how to pick them |
 | **[prtv-slide-settings](prtv-slide-settings/SKILL.md)** | Slide strip, duration, 15 transitions, progress bar, backgrounds, defaults, templates |
 | **[prtv-element-layout](prtv-element-layout/SKILL.md)** | Position, depth, right-click menu, perspective, 57 entrance presets, kiosk links, TV layout rules |
+| **[prtv-persistent-element](prtv-persistent-element/SKILL.md)** | Persistent element: enabling it, On all slides / Persistent on, Above all / Below all, behaviour in transitions, TV load test, static frame + animated content, duplicate and delete traps |
 | **[prtv-text-element](prtv-text-element/SKILL.md)** | Native text via TinyMCE: what persists, menu-row traps, bulk edits |
 | **[prtv-html-block-animation](prtv-html-block-animation/SKILL.md)** | HTML block, CSS keyframes, SVG filters, SMIL without JavaScript; recipes |
 | **[prtv-video](prtv-video/SKILL.md)** | Video element, background video, embeds, sound on TVs, seamless loops |
 | **[prtv-widgets](prtv-widgets/SKILL.md)** | Widgets (informers): URL rules, transparency, sizing, network risks, acceptance |
 | **[prtv-widgets-catalog](prtv-widgets-catalog/SKILL.md)** | Per-widget parameters and ready embeds for ~30 widget builders on s.prtv.su, plus PRTV RSS and PRTV Google |
 | **[prtv-design-mockups](prtv-design-mockups/SKILL.md)** | Mock-ups with live widgets: built-in perspective, billboard, screen in an interior with glare, newspaper page, screens on facades, frosted card over a photo |
+| **[prtv-template-patterns](prtv-template-patterns/SKILL.md)** | Techniques from the system templates: player layer bands, four permanent-element modes, PNG window over live video, one video through all slides, transitions with permanent layers, greeting card by layers, finance and news screens, virtual studio |
+| **[prtv-collections](prtv-collections/SKILL.md)** | Collections: a remote-controlled menu of slideshows under one number — collection vs stream, creating and styling tiles and covers, remote navigation, designing section slideshows (contents slide, sidebar highlight, remote hints, feed and playlist durations), traps, checklist |
 | **[prtv-tv-player](prtv-tv-player/SKILL.md)** | PRTV on a TV: app and APK, browsers per brand, autostart, HDMI-CEC sleep, cache and USB offline, burn-in prevention, speeding up weak TVs |
 
 ## About PRTV
@@ -117,6 +121,7 @@ Discovery index (Agent Skills Discovery RFC v0.2.0): https://prtvbiz-design.gith
 
 ## Links
 
+- Version 1.5 (2026-12-13): new prtv-template-patterns (analysis of the nine Misc system templates); updated prtv-element-layout (permanent-element modes and layer bands), prtv-slide-settings (transitions with permanent elements), prtv-templates (Misc list, preview without copying, hard-coded calendar month). New prtv-collections (collections and the «Измайлово» and «Детская» collection templates), prtv-slideshow-settings (whole-slideshow settings, burn-in rainbow) and prtv-persistent-element (persistent element, TV load test); prtv-integrations corrected (a collection is a menu, not slideshows in a row); prtv-tv-player: collection code field and Back.
 - Version 1.4 (2026-10-10): new prtv-informer-rss, prtv-informer-google, prtv-design-mockups; updated prtv-feed-widget, prtv-widgets, prtv-widgets-catalog, prtv-element-layout, prtv-integrations, prtv-digital-signage.
 - Site of the set: https://prtvbiz-design.github.io/prtv-skills/
 - Editor: https://prtv.pro · Widgets: https://s.prtv.su/informery · Articles and cases: https://s.prtv.su
