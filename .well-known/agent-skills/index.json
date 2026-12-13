@@ -111,7 +111,7 @@
       "type": "skill-md",
       "description": "Free PRTV (prtv.pro) system templates as a first test of the service — where the catalogue is (about 110 templates in Menu board, Business, Calendar, School, Residential building, Misc), how to preview a template by number on a TV without signing up, how to copy it to your account (the Copy button needs a slideshow group), rename it, replace prices, fix an expired countdown and restyle a widget, lighten a template for a weak TV, which templates are paid and the padlock trap; template numbers by industry. Use when someone wants to try PRTV quickly, take a ready menu-board or industry slideshow template, or an agent is asked to copy a template and edit it. Triggers (RU) шаблон PRTV, бесплатный шаблон меню борда, забрать шаблон, скопировать шаблон prtv.pro, поменять цены в шаблоне, шаблон слайд-шоу для телевизора.",
       "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-templates/SKILL.md",
-      "digest": "sha256:5f65e64a53797ab1f3e0381c87877fa44df9442059d595963e598fc602ebcc2e"
+      "digest": "sha256:47dd6298773038cda58adcd7a8b2b7acc506a5507a0fc50ce341d1b9e2ec0a82"
     },
     {
       "name": "prtv-informer-rss",
@@ -139,7 +139,7 @@
       "type": "skill-md",
       "description": "Live data and automation in PRTV (prtv.pro) — menus and prices from iiko, R_Keeper and Quick Resto, tables from Excel, schedules from Google Calendar, VK, Telegram and Odnoklassniki posts, YouTube, VK Video and own video hosting, Google Slides, Yandex Maps reviews and panoramas, IP cameras over RTSP, voting from phones, ad-free music, streams (switching slideshows on a schedule), collections, impression statistics for advertisers, licences and the binding trap, earning from the screen. Use when a menu or schedule must update on screen without manual edits, a POS system, camera, social feed or video must be connected, different slideshows should run in the morning and evening, or an advertiser needs a report. Triggers (RU) меню из iiko на телевизор, R_Keeper меню борд, Quick Resto экран, Excel на телевизоре, Google календарь на экране, IP-камера RTSP на телевизор, VK видео на экране, потоки PRTV расписание, статистика показов рекламы.",
       "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-integrations/SKILL.md",
-      "digest": "sha256:0e16841633ce4a4c93cdda838205dee237e446b2569f081a81ca96b27bb3d715"
+      "digest": "sha256:da62bf39833bb7cdeea68471d303ec9d58c7aa716924b9b4347dab7a3ffccb51"
     },
     {
       "name": "prtv-editor-overview",
@@ -156,18 +156,32 @@
       "digest": "sha256:3c32cb9c5cff8bbeb5af8455c8bba7656cb684b4e43adae853793afd7592dc0a"
     },
     {
+      "name": "prtv-slideshow-settings",
+      "type": "skill-md",
+      "description": "Slideshow-level controls in the PRTV (prtv.pro) digital-signage editor — the eight header icons, the Slideshow settings panel (name, cover, group, orientation, venue type, slide previews, password, interaction before start, radio, address, fonts, screen burn-in protection, offline image, slide size), Defaults with Apply to all, Canvas settings, preview window and offline package export. Use when configuring a whole slideshow for a TV, sign or menu board — burn-in protection (\"rainbow\"), autostart without a remote, default address for clocks and weather, canvas size, common durations and transitions. Triggers (RU) настройки слайд-шоу PRTV, профилактика матрицы, радуга, выгорание экрана, применить для всех.",
+      "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-slideshow-settings/SKILL.md",
+      "digest": "sha256:6d3d507af4d28c297c44eec8e0c95e5942b7fa9fa6db579e4138ecd43e0d475a"
+    },
+    {
       "name": "prtv-slide-settings",
       "type": "skill-md",
       "description": "Slide-level controls in the PRTV (prtv.pro) digital-signage editor — the slide strip and its hover buttons (settings, save as template, duplicate, delete), reordering, display duration, 15 transition effects, progress bar, slide background (colour / image / video), default styles for new elements, slideshow-wide defaults with Apply to all, templates, and reading the active slide from the DOM. Use when adding, duplicating, reordering or configuring slides of a menu board or TV slideshow in prtv.pro — timing, transitions, backgrounds, templates. Triggers (RU) слайды в PRTV, длительность слайда, переход между слайдами, фон слайда, шаблон слайда.",
       "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-slide-settings/SKILL.md",
-      "digest": "sha256:8bff3a7a9765b2a68eb5930cbf26d91ea98c78c25a0ab9acd6b6dcbf58d1c75c"
+      "digest": "sha256:9c9ca0bf162b81db08aab2f3b2e970ad05c70f1411da59ae8ddbed4e1cbd5f66"
     },
     {
       "name": "prtv-element-layout",
       "type": "skill-md",
       "description": "Placing and controlling elements on a slide in the PRTV (prtv.pro) digital-signage editor — position and size by dragging, rotation, depth (layers), keep aspect ratio, permanent elements on every slide, the right-click menu, perspective (fitting an element into a slanted frame), entrance animations (57 presets), clickable links for touch kiosks, and layout rules for a TV screen (safe zone, type sizes by distance, contrast, 60/30/10 palette, motion). Use when moving, resizing, layering, animating or linking an element, or checking the composition of a menu board or promo slide in prtv.pro. Triggers (RU) расположить элемент, слои, анимация появления, кликабельный элемент, безопасная зона, вёрстка слайда PRTV.",
       "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-element-layout/SKILL.md",
-      "digest": "sha256:5710f33f42df6d8b5e92d3c4f254c374d7f0f87f87270d37a672021d4a1ad4bd"
+      "digest": "sha256:350af72d8a744128c5b686f2e461406c5fe9e973805f5069a7b4286575b84fc5"
+    },
+    {
+      "name": "prtv-persistent-element",
+      "type": "skill-md",
+      "description": "Persistent elements in the PRTV (prtv.pro) digital-signage editor — an element created once on one slide and shown on all or selected slides, which does not take part in slide transitions and is not re-created when the slide changes. How to enable it (Persistent element, On all slides, Persistent on, Above all / Below all), where it lives, traps (duplicating or deleting the owner slide, hidden double copies), a load test on a TV, and the design device \"static frame + animated content\". Use for clocks, logo, footer, frame, ticker and any CSS animation that must run smoothly through the whole show. Triggers (RU) постоянный элемент PRTV, элемент на всех слайдах, часы на каждом слайде, постоянная рамка.",
+      "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-persistent-element/SKILL.md",
+      "digest": "sha256:fa8f6c658784466c67c8e179890d66530e4fec152aa218be375edf0f25f47f52"
     },
     {
       "name": "prtv-text-element",
@@ -212,11 +226,25 @@
       "digest": "sha256:3e7e5a719aa6a8d9e9de9906fdab332f50c3840d9e13c9096f227760a1cdc77e"
     },
     {
+      "name": "prtv-template-patterns",
+      "type": "skill-md",
+      "description": "Designer techniques from the PRTV (prtv.pro) system templates in the Misc («Разное») category — how the player stacks layers (permanent \"under all\" → slide content → permanent \"over all\"), the four permanent-element modes and putting one slide's element above a shared frame, a PNG window over live video and widgets, one video through every slide without restarting (Fireplace), transitions with permanent layers and continuity without them (Olympics — repeated plates, a next-slide teaser, a cascade built from durations), a greeting card layer by layer, finance and news screens, a virtual studio, traps found. Use when building a greeting card, a layered holiday or promo screen, a TV channel with sections, a finance or news screen, a screen in an interior, or before copying a system template. Triggers (RU) приёмы шаблонов PRTV, постоянный элемент слои, окно в PNG над видео, открытка слои, финансовый экран, новостной канал, виртуальная студия.",
+      "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-template-patterns/SKILL.md",
+      "digest": "sha256:f43c46c630bdf7fcd8d29aee1218d758b5e337cfe19fcf95f736fc439a8cecda"
+    },
+    {
+      "name": "prtv-collections",
+      "type": "skill-md",
+      "description": "Collections («Подборки») in PRTV (prtv.pro) — a menu of several slideshows under one number that the viewer switches between with the TV remote. Collection vs stream vs single slideshow and when to use one (hotel room, home and district TV, kids zone, waiting area), creating and styling (tiles, covers, welcome phrase, colours, background, code, preview /set/<code>), remote navigation (OK, Back, ←→ slides, ↑↓ feeds and playlists), designing section slideshows from the «Измайлово» and «Детская» templates (contents slide with page numbers, \"you are here\" highlight, remote hints only where they work, feed = posts × time per post, hour-long playlist, live stream as a permanent element, technical slide), traps and a checklist. Use when building or styling a collection, making interactive TV for a guest, child or resident, or choosing between a collection and a stream. Triggers (RU) подборка PRTV, меню на телевизоре, ТВ в номере отеля, детская комната ТВ, навигация пультом.",
+      "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-collections/SKILL.md",
+      "digest": "sha256:b6ab5b87160adc2a5f34bf9f4aa30697d3c97596e2877ddcfaf267af2ee6b406"
+    },
+    {
       "name": "prtv-tv-player",
       "type": "skill-md",
       "description": "Running a PRTV slideshow on a TV and keeping it stable — prtv.su (5-digit) and prtv.pro (7-digit) numbers, the PRTV app for Android TV, Google TV, Yandex TV and Sber TV (APK, unknown sources), browsers for Samsung, LG, Sony, Xiaomi, Huawei, a plain TV with a stick, autostart after power-on (Launch On Boot), screen on/off by schedule via HDMI-CEC, caching and full offline from a USB stick (prtvsh folder), burn-in prevention, remote control, portrait screens, TV requirements, diagnosing and speeding up a slow slideshow. Use when a PRTV slideshow must go on a TV, lags, does not start by itself, disappears without internet, or the screen must switch off at night. Triggers (RU) приложение PRTV для телевизора, APK PRTV, тормозит слайд-шоу на Android TV, автозапуск приложения Android TV, режим сна HDMI-CEC, слайд-шоу с флешки без интернета, выгорание экрана телевизора.",
       "url": "https://prtvbiz-design.github.io/prtv-skills/prtv-tv-player/SKILL.md",
-      "digest": "sha256:67e873379fbe28f03c7800e3572c0316b369e793ee6476b3e250e57913cc248e"
+      "digest": "sha256:a5b58c28ce6019b19cca078f8d9aaf152e9778c4030fc5245f66fdfd0f18cd40"
     }
   ]
 }
