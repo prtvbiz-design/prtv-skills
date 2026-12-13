@@ -22,9 +22,9 @@ ORDER = [
     "tv-signage-setup", "menu-board-by-venue", "hotel-digital-signage", "auto-service-signage",
     "beauty-salon-signage", "retail-store-signage", "clinic-signage",
     "fitness-club-signage", "office-signage", "prtv-templates", "prtv-informer-rss", "prtv-informer-google", "prtv-feed-widget", "prtv-integrations", "prtv-editor-overview", "prtv-agent-rules",
-    "prtv-slide-settings", "prtv-element-layout", "prtv-text-element",
+    "prtv-slideshow-settings", "prtv-slide-settings", "prtv-element-layout", "prtv-persistent-element", "prtv-text-element",
     "prtv-html-block-animation", "prtv-video", "prtv-widgets",
-    "prtv-widgets-catalog", "prtv-design-mockups", "prtv-tv-player",
+    "prtv-widgets-catalog", "prtv-design-mockups", "prtv-template-patterns", "prtv-collections", "prtv-tv-player",
 ]
 
 skills = []
